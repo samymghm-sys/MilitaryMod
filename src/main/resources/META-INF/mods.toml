@@ -1,0 +1,11 @@
+modLoader="javafml"
+loaderVersion="[40,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="militarymod"
+version="0.1.0"
+displayName="MilitaryMod"
+description='''
+A Minecraft 1.18.2 utility and vehicle sandbox mod.
+'''
