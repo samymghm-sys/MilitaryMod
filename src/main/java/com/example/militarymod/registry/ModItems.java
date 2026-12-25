@@ -1,7 +1,6 @@
 package com.example.militarymod.registry;
 
 import com.example.militarymod.MilitaryMod;
-import net.minecraft.world.item.CreativeModeTab;
 import net.minecraft.world.item.Item;
 import net.minecraftforge.registries.DeferredRegister;
 import net.minecraftforge.registries.ForgeRegistries;
@@ -15,17 +14,27 @@ public final class ModItems {
 
     public static final RegistryObject<Item> FIELD_RADIO = ITEMS.register(
             "field_radio",
-            () -> new Item(new Item.Properties().tab(CreativeModeTab.TAB_TOOLS).stacksTo(1))
+            () -> new Item(new Item.Properties().tab(ModCreativeTabs.MILITARYMOD_TAB).stacksTo(1))
     );
 
     public static final RegistryObject<Item> REPAIR_TOOLKIT = ITEMS.register(
             "repair_toolkit",
-            () -> new Item(new Item.Properties().tab(CreativeModeTab.TAB_TOOLS).stacksTo(1))
+            () -> new Item(new Item.Properties().tab(ModCreativeTabs.MILITARYMOD_TAB).stacksTo(1))
     );
 
     public static final RegistryObject<Item> SUPPLY_CRATE = ITEMS.register(
             "supply_crate",
-            () -> new Item(new Item.Properties().tab(CreativeModeTab.TAB_DECORATIONS).stacksTo(16))
+            () -> new Item(new Item.Properties().tab(ModCreativeTabs.MILITARYMOD_TAB).stacksTo(16))
+    );
+
+    public static final RegistryObject<Item> CAPTURE_TOKEN = ITEMS.register(
+            "capture_token",
+            () -> new Item(new Item.Properties().tab(ModCreativeTabs.MILITARYMOD_TAB).stacksTo(16))
+    );
+
+    public static final RegistryObject<Item> VEHICLE_KEY = ITEMS.register(
+            "vehicle_key",
+            () -> new Item(new Item.Properties().tab(ModCreativeTabs.MILITARYMOD_TAB).stacksTo(1))
     );
 
     private ModItems() {}
