@@ -1,5 +1,8 @@
 {
   "item.militarymod.field_radio": "Field Radio",
   "item.militarymod.repair_toolkit": "Repair Toolkit",
-  "item.militarymod.supply_crate": "Supply Crate"
+  "item.militarymod.supply_crate": "Supply Crate",
+  "item.militarymod.capture_token": "Capture Token",
+  "item.militarymod.vehicle_key": "Vehicle Key",
+  "itemGroup.militarymod": "MilitaryMod"
 }
